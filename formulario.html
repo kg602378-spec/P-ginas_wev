@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario HTML</title>
+</head>
+<body>
+    <h1>Formulario de Registro</h1>
+    
+    <form action="formulario.html" method="GET">
+        <label for="nombre">Nombre:</label><br>
+        <input type="text" id="nombre" name="nombre"><br><br>
+
+        <label for="apellidos">Apellidos:</label><br>
+        <input type="text" id="apellidos" name="apellidos"><br><br>
+
+        <label for="edad">Edad:</label><br>
+        <input type="number" id="edad" name="edad"><br><br>
+
+        <label for="confidencial">Confidencial:</label><br>
+        <input type="password" id="confidencial" name="confidencial"><br><br>
+
+        <label for="contrasena">Contraseña:</label><br>
+        <input type="password" id="contrasena" name="contrasena"><br><br>
+
+        <label for="pais">País:</label><br>
+        <select id="pais" name="pais">
+            <option value="">Seleccione país</option>
+            <option value="MX">México</option>
+            <option value="ES">España</option>
+            <option value="AR">Argentina</option>
+        </select><br><br>
+
+        <label>Seleccione imagen:</label><br>
+        <input type="file" name="imagen"><br>
+        <small>Seleccione archivo. Sin archivos seleccionados</small><br><br>
+
+        <label>Seleccione Sistema Operativo:</label><br>
+        <input type="radio" id="windows" name="so" value="Windows">
+        <label for="windows">Windows</label><br>
+        <input type="radio" id="linux" name="so" value="Linux">
+        <label for="linux">Linux</label><br>
+        <input type="radio" id="mac" name="so" value="Mac">
+        <label for="mac">Mac</label><br><br>
+
+        <label>Seleccione:</label><br>
+        <input type="checkbox" id="html5" name="tecnologia" value="HTML5">
+        <label for="html5">HTML 5</label><br>
+        <input type="checkbox" id="css" name="tecnologia" value="CSS">
+        <label for="css">CSS</label><br>
+        <input type="checkbox" id="javascript" name="tecnologia" value="JavaScript">
+        <label for="javascript">JavaScript</label><br><br>
+
+        <label for="correo">Correo Electrónico:</label><br>
+        <input type="email" id="correo" name="correo"><br><br>
+
+        <label for="fecha">Fecha:</label><br>
+        <input type="date" id="fecha" name="fecha"><br><br>
+
+        <label for="hora">Hora:</label><br>
+        <input type="time" id="hora" name="hora"><br><br>
+
+        <label for="comentarios">Comentarios:</label><br>
+        <textarea id="comentarios" name="comentarios" rows="4" cols="50">Este comentario será enviado</textarea><br><br>
+
+        <label for="rango">Rango Valores:</label><br>
+        <input type="range" id="rango" name="rango" min="0" max="100"><br><br>
+
+        <input type="submit" value="Agregar">
+        <input type="button" value="Modificar">
+        <input type="reset" value="Limpiar Formulario">
+    </form>
+
+    <br>
+    <a href="index.html">
+
+</body>
+</html>
